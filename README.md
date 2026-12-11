@@ -1,4 +1,4 @@
-# ASCENT 🔋🚁
+# Hephaestus-ASCENT
 ### Autonomous Battery Swap and Charging Base Station for Drones
 *Part of the Icarus drone system · repo: Hephaestus-ASCENT*
 
@@ -33,7 +33,7 @@ The result is a drone that can fly repeated missions unattended.
 <br clear="all">
 
 ## Status
-✅ The complete station is **built, tested with a real drone, and recorded on video**.
+ The complete station is **built, tested with a real drone, and recorded on video**.
 
 ## Highlights
 <img align="right" src="images/fig11-charger-and-smps.jpg" alt="Battery charger and power supply that charge the removed battery" width="260">
