@@ -1,6 +1,8 @@
 # Hephaestus-ASCENT
 ### Autonomous Battery Swap and Charging Base Station for Drones
 *Part of the Icarus drone system · repo: Hephaestus-ASCENT*
+***
+🏅 **National Finalist (Top 20 of 500+ teams), ISRO Robotics Challenge – URSC (IROC-U) 2026**
 
 <p align="center">
   <img src="images/demo.gif" alt="ASCENT autonomous battery swap, looping" width="700">
