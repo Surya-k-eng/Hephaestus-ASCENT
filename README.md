@@ -64,4 +64,4 @@ Embedded control (Arduino MEGA + CNC shield) · stepper motors and drivers · li
 ## Contact
 Design details available on request once the disclosure process allows.
 
-📫 *[your email]* · *[LinkedIn]*
+📫 *suryak.engineer@gmail.com* · *https://www.linkedin.com/in/surya-k-926994292/*
